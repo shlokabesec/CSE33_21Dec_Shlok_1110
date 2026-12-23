@@ -1,0 +1,11 @@
+{
+  "name": "student-record-api",
+  "version": "1.0.0",
+  "description": "REST API for student record management",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mongoose": "^8.8.0"
+  }
+}
